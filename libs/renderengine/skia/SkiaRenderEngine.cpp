@@ -1245,7 +1245,7 @@ void SkiaRenderEngine::drawLayersInternal(
                     }
                     skgpu::ganesh::Flush(activeSurface);
                 }
-                //continue;
+                continue;
             }
 #endif
             if (layer.source.buffer.useTextureFiltering) {

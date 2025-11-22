@@ -1572,7 +1572,6 @@ std::vector<LayerFE::LayerSettings> Output::generateClientCompositionRequests(
         const Region clip(viewportRegion.intersect(layerState.visibleRegion));
         ALOGV("Layer: %s", layerFE.getDebugName());
 #ifdef MTK_IN_DISPLAY_FINGERPRINT
-#define DITHER_LAYER_NAME " SurfaceView[UdfpsControllerOverlay](BLAST)"
     if (!layerFE.mDither.checked){
         layerFE.mDither.enabled = false;
         ALOGV("Dither is off");
